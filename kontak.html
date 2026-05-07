@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak & Reservasi - Hotel Edotel Kusuma</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-icon"><i class="fas fa-hotel"></i></span>
+                    <span class="logo-text">Edotel <span>Kusuma</span></span>
+                </a>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="tentang.html">Tentang Kami</a></li>
+                    <li><a href="kamar.html">Kamar</a></li>
+                    <li><a href="fasilitas.html">Fasilitas</a></li>
+                    <li><a href="kontak.html" class="active">Kontak</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+            <a href="kontak.html" class="btn btn-primary">Pesan Sekarang</a>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner contact-banner">
+        <div class="banner-overlay"></div>
+        <div class="banner-content">
+            <h1>Kontak & Reservasi</h1>
+            <nav class="breadcrumb">
+                <a href="index.html">Beranda</a>
+                <span>/</span>
+                <span>Kontak</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="contact-info section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Hubungi Kami</span>
+                <h2 class="section-title">Kami Siap Membantu Anda</h2>
+                <p class="section-desc">Tim kami tersedia 24 jam untuk menjawab pertanyaan dan membantu dengan reservasi Anda.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Alamat</h3>
+                    <p>Jl. Kusuma No. 123<br>Kota Indah, Jawa Barat 40123<br>Indonesia</p>
+                    <a href="#map" class="contact-link">Lihat di Peta</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Telepon</h3>
+                    <p>Reservasi: (021) 1234-5678<br>Front Desk: (021) 1234-5679<br>Fax: (021) 1234-5680</p>
+                    <a href="tel:+622112345678" class="contact-link">Hubungi Sekarang</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>Reservasi: booking@edotelkusuma.com<br>Info: info@edotelkusuma.com<br>Marketing: marketing@edotelkusuma.com</p>
+                    <a href="mailto:info@edotelkusuma.com" class="contact-link">Kirim Email</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Jam Operasional</h3>
+                    <p>Front Desk: 24 Jam<br>Reservasi: 08.00 - 22.00<br>Restoran: 06.00 - 22.00</p>
+                    <span class="contact-link status-open">Buka Sekarang</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Form Section -->
+    <section class="reservation-section section-padding bg-light">
+        <div class="container">
+            <div class="reservation-wrapper">
+                <div class="reservation-form-container">
+                    <div class="section-header text-left">
+                        <span class="section-subtitle">Reservasi</span>
+                        <h2 class="section-title">Formulir Pemesanan</h2>
+                    </div>
+                    <form class="reservation-form" id="reservationForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">Nama Depan *</label>
+                                <input type="text" id="firstName" name="firstName" required placeholder="Masukkan nama depan">
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Nama Belakang *</label>
+                                <input type="text" id="lastName" name="lastName" required placeholder="Masukkan nama belakang">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="email@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Nomor Telepon *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="0812-3456-7890">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkin">Tanggal Check-in *</label>
+                                <input type="date" id="checkin" name="checkin" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="checkout">Tanggal Check-out *</label>
+                                <input type="date" id="checkout" name="checkout" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="roomType">Tipe Kamar *</label>
+                                <select id="roomType" name="roomType" required>
+                                    <option value="">Pilih Tipe Kamar</option>
+                                    <option value="standard">Kamar Standard - Rp 225.000/malam</option>
+                                    <option value="deluxe">Kamar Deluxe - Rp 275.000/malam</option>
+                                    <option value="family">deluxe suite - Rp 350.000/malam</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="numRooms">Jumlah Kamar *</label>
+                                <select id="numRooms" name="numRooms" required>
+                                    <option value="1">1 Kamar</option>
+                                    <option value="2">2 Kamar</option>
+                                    <option value="3">3 Kamar</option>
+                                    <option value="4">4 Kamar</option>
+                                    <option value="5+">5+ Kamar</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="adults">Dewasa *</label>
+                                <select id="adults" name="adults" required>
+                                    <option value="1">1 Dewasa</option>
+                                    <option value="2" selected>2 Dewasa</option>
+                                    <option value="3">3 Dewasa</option>
+                                    <option value="4">4 Dewasa</option>
+                                    <option value="5+">5+ Dewasa</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="children">Anak-anak</label>
+                                <select id="children" name="children">
+                                    <option value="0" selected>0 Anak</option>
+                                    <option value="1">1 Anak</option>
+                                    <option value="2">2 Anak</option>
+                                    <option value="3">3 Anak</option>
+                                    <option value="4+">4+ Anak</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="specialRequests">Permintaan Khusus</label>
+                            <textarea id="specialRequests" name="specialRequests" rows="4" placeholder="Tulis permintaan khusus Anda (opsional)"></textarea>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">Saya ingin menerima newsletter dan penawaran spesial</label>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">Saya menyetujui <a href="#">syarat dan ketentuan</a> *</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg btn-block">Kirim Reservasi</button>
+                    </form>
+                </div>
+                <div class="reservation-info">
+                    <div class="info-card">
+                        <h3><i class="fas fa-info-circle"></i> Informasi Penting</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Check-in: 14.00 WIB</li>
+                            <li><i class="fas fa-check"></i> Check-out: 12.00 WIB</li>
+                            <li><i class="fas fa-check"></i> Deposit diperlukan saat check-in</li>
+                            <li><i class="fas fa-check"></i> Pembatalan gratis 24 jam sebelumnya</li>
+                            <li><i class="fas fa-check"></i> Anak di bawah 5 tahun gratis</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h3><i class="fas fa-percent"></i> Diskon Spesial</h3>
+                        <ul>
+                            <li><i class="fas fa-tag"></i> Diskon 10% untuk menginap 3+ malam</li>
+                            <li><i class="fas fa-tag"></i> Diskon 15% untuk member</li>
+                            <li><i class="fas fa-tag"></i> Diskon 20% untuk early bird</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h3><i class="fas fa-credit-card"></i> Metode Pembayaran</h3>
+                        <div class="payment-methods">
+                            <i class="fab fa-cc-visa" title="Visa"></i>
+                            <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+                            <i class="fab fa-cc-amex" title="American Express"></i>
+                            <i class="fas fa-university" title="Bank Transfer"></i>
+                            <i class="fas fa-money-bill-wave" title="Cash"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Contact Section -->
+    <section class="quick-contact section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Kontak Cepat</span>
+                <h2 class="section-title">Hubungi Kami Langsung</h2>
+            </div>
+            <div class="quick-contact-grid">
+                <a href="tel:+622112345678" class="quick-contact-card phone">
+                    <div class="quick-contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Telepon</h3>
+                    <p>(021) 1234-5678</p>
+                    <span class="quick-contact-btn">Hubungi Sekarang</span>
+                </a>
+                <a href="https://wa.me/6281234567890" class="quick-contact-card whatsapp" target="_blank">
+                    <div class="quick-contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>+62 812-3456-7890</p>
+                    <span class="quick-contact-btn">Chat Sekarang</span>
+                </a>
+                <a href="mailto:info@edotelkusuma.com" class="quick-contact-card email">
+                    <div class="quick-contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>info@edotelkusuma.com</p>
+                    <span class="quick-contact-btn">Kirim Email</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section" id="map">
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps?q=SMK+Negeri+1+Banyuwangi&output=embed" 
+                width="100%" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy"
+                title="Lokasi Hotel Edotel Kusuma">
+            </iframe>
+        </div>
+        <div class="map-info">
+            <div class="container">
+                <div class="map-info-content">
+                    <h3><i class="fas fa-map-marked-alt"></i> Lokasi Strategis</h3>
+                    <p>Hotel Edotel Kusuma terletak di lokasi strategis yang mudah dijangkau:</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">FAQ</span>
+                <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+            </div>
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Bagaimana cara membatalkan reservasi?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Anda dapat membatalkan reservasi melalui email atau telepon. Pembatalan gratis hingga 24 jam sebelum tanggal check-in. Pembatalan dalam waktu kurang dari 24 jam akan dikenakan biaya satu malam.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Apakah tersedia parkir di hotel?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ya, kami menyediakan parkir gratis untuk tamu hotel. Area parkir kami luas dan aman dengan pengawasan 24 jam.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Bisakah saya check-in lebih awal?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Early check-in tersedia berdasarkan ketersediaan kamar. Kami sarankan untuk menghubungi kami sehari sebelumnya untuk mengkonfirmasi ketersediaan early check-in.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Apakah hotel menerima hewan peliharaan?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ya, kami adalah hotel pet-friendly. Hewan peliharaan diperbolehkan dengan biaya tambahan Rp 200.000 per malam. Harap informasikan saat reservasi.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Apakah tersedia sarapan?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ya, sarapan buffet tersedia setiap hari pukul 06.00 - 10.00 WIB di Restoran Kusuma. Beberapa paket kamar sudah termasuk sarapan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-overlay"></div>
+        <div class="container">
+            <div class="cta-content">
+                <h2>Masih Punya Pertanyaan?</h2>
+                <p>Tim kami siap membantu Anda. Hubungi kami kapan saja!</p>
+                <a href="tel:+622112345678" class="btn btn-primary btn-lg"><i class="fas fa-phone-alt"></i> Hubungi Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <span class="logo-icon"><i class="fas fa-hotel"></i></span>
+                        <span class="logo-text">Edotel <span>Kusuma</span></span>
+                    </div>
+                    <p>Hotel Edotel Kusuma menyediakan pengalaman menginap terbaik dengan pelayanan berkualitas dan fasilitas modern.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Tautan Cepat</h3>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="kamar.html">Kamar</a></li>
+                        <li><a href="fasilitas.html">Fasilitas</a></li>
+                        <li><a href="kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Fasilitas</h3>
+                    <ul>
+                        <li><a href="fasilitas.html">Kolam Renang</a></li>
+                        <li><a href="fasilitas.html">Restoran</a></li>
+                        <li><a href="fasilitas.html">Pusat Kebugaran</a></li>
+                        <li><a href="fasilitas.html">Spa & Wellness</a></li>
+                        <li><a href="fasilitas.html">Ruang Meeting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Hubungi Kami</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Jl. Kusuma No. 123, Kota Indah</li>
+                        <li><i class="fas fa-phone"></i> (021) 1234-5678</li>
+                        <li><i class="fas fa-envelope"></i> info@edotelkusuma.com</li>
+                        <li><i class="fas fa-clock"></i> 24 Jam</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Hotel Edotel Kusuma. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content modal-small">
+            <span class="modal-close">&times;</span>
+            <div class="modal-success">
+                <i class="fas fa-check-circle"></i>
+                <h3>Reservasi Berhasil!</h3>
+                <p>Terima kasih telah memilih Hotel Edotel Kusuma. Tim kami akan menghubungi Anda dalam waktu 24 jam untuk konfirmasi.</p>
+                <button class="btn btn-primary" onclick="closeModal()">Tutup</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

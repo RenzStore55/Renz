@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Edotel Kusuma - Penginapan Nyaman & Elegan</title>
+    <link rel="icon" type="image/png" href="pngtree-hotel-icon-for-personal-and-commercial-use-png-image_1044892.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-icon"><i class="fas fa-hotel"></i></span>
+                    <span class="logo-text">Edotel <span>Kusuma</span></span>
+                </a>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Beranda</a></li>
+                    <li><a href="tentang.html">Tentang Kami</a></li>
+                    <li><a href="kamar.html">Kamar</a></li>
+                    <li><a href="fasilitas.html">Fasilitas</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+            <a href="kontak.html" class="btn btn-primary">Pesan Sekarang</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Selamat Datang di Hotel Edotel Kusuma</h1>
+            <p>Pengalaman menginap yang tak terlupakan dengan pelayanan terbaik dan fasilitas modern</p>
+            <div class="hero-buttons">
+                <a href="kamar.html" class="btn btn-primary">Lihat Kamar</a>
+                <a href="kontak.html" class="btn btn-secondary">Reservasi</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="booking-form">
+        <div class="container">
+            <form class="booking-form-inner">
+                <div class="form-group">
+                    <label><i class="fas fa-calendar-check"></i> Check-in</label>
+                    <input type="date" id="checkin" required>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-calendar-times"></i> Check-out</label>
+                    <input type="date" id="checkout" required>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-user-friends"></i> Tamu</label>
+                    <select id="guests">
+                        <option value="1">1 Dewasa</option>
+                        <option value="2" selected>2 Dewasa</option>
+                        <option value="3">3 Dewasa</option>
+                        <option value="4">4 Dewasa</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-bed"></i> Kamar</label>
+                    <select id="rooms">
+                        <option value="1" selected>1 Kamar</option>
+                        <option value="2">2 Kamar</option>
+                        <option value="3">3 Kamar</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Cek Ketersediaan</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <section class="about-preview section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Tentang Kami</span>
+                <h2 class="section-title">Hotel Terbaik untuk Perjalanan Anda</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/unnamed.jpg" alt="Hotel Edotel Kusuma">
+                    <div class="experience-badge">
+                        <span class="years">19+</span>
+                        <span class="text">Tahun</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Kenapa Memilih Edotel Kusuma?</h3>
+                    <p>Hotel Edotel Kusuma merupakan pilihan utama bagi wisatawan yang menginginkan kenyamanan dan pelayanan berkualitas. Terletak di lokasi strategis, hotel kami menawarkan akses mudah ke berbagai destinasi wisata dan pusat perbelanjaan.</p>
+                    <p>Dengan staf yang ramah dan profesional, kami berkomitmen untuk memberikan pengalaman menginap yang tak terlupakan bagi setiap tamu.</p>
+                    <ul class="about-features">
+                        <li><i class="fas fa-check-circle"></i> Lokasi Strategis</li>
+                        <li><i class="fas fa-check-circle"></i> Pelayanan 24 Jam</li>
+                        <li><i class="fas fa-check-circle"></i> Fasilitas Modern</li>
+                        <li><i class="fas fa-check-circle"></i> Harga Terjangkau</li>
+                    </ul>
+                    <a href="tentang.html" class="btn btn-outline">Selengkapnya</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Preview Section -->
+    <section class="rooms-preview section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Kamar Kami</span>
+                <h2 class="section-title">Pilihan Kamar yang Nyaman</h2>
+            </div>
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="images/kamar.jpg" alt="Kamar Standard">
+                        <span class="room-badge">Populer</span>
+                    </div>
+                    <div class="room-info">
+                        <h3>Kamar Standard</h3>
+                        <p>Kamar nyaman dengan fasilitas lengkap untuk perjalanan bisnis atau liburan.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> 1 Tempat Tidur</span>
+                            <span><i class="fas fa-user"></i> 2 Tamu</span>
+                            <span><i class="fas fa-wifi"></i> WiFi</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">Rp 350.000</span>
+                            <span class="per-night">/malam</span>
+                        </div>
+                        <a href="kontak.html" class="btn btn-primary btn-block">Pesan Sekarang</a>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="images/room-deluxe.jpg" alt="Kamar Deluxe">
+                        <span class="room-badge">Terbaik</span>
+                    </div>
+                    <div class="room-info">
+                        <h3>Kamar Deluxe</h3>
+                        <p>Kamar luas dengan pemandangan indah dan fasilitas premium.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> 1 King Bed</span>
+                            <span><i class="fas fa-user"></i> 2 Tamu</span>
+                            <span><i class="fas fa-wifi"></i> WiFi</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">Rp 550.000</span>
+                            <span class="per-night">/malam</span>
+                        </div>
+                        <a href="kontak.html" class="btn btn-primary btn-block">Pesan Sekarang</a>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="images/room-suite.jpg" alt="Suite Presiden">
+                        <span class="room-badge">Eksklusif</span>
+                    </div>
+                    <div class="room-info">
+                        <h3>Suite Presiden</h3>
+                        <p>Pengalaman menginap mewah dengan ruang tamu terpisah dan layanan butler.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> 2 Kamar Tidur</span>
+                            <span><i class="fas fa-user"></i> 4 Tamu</span>
+                            <span><i class="fas fa-wifi"></i> WiFi</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">Rp 1.200.000</span>
+                            <span class="per-night">/malam</span>
+                        </div>
+                        <a href="kontak.html" class="btn btn-primary btn-block">Pesan Sekarang</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="kamar.html" class="btn btn-outline">Lihat Semua Kamar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Preview Section -->
+    <section class="facilities-preview section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Fasilitas</span>
+                <h2 class="section-title">Fasilitas Terbaik Kami</h2>
+            </div>
+            <div class="facilities-grid">
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-fan"></i>
+                    </div>
+                    <h3>AC</h3>
+                    <p>Settiap kamar memiliki AC nya sendiri.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Restoran</h3>
+                    <p>Sajian lezat dengan menu lokal dan internasional.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Resepsionis</h3>
+                    <p>selalu tersedia 24 jam.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>WiFi Gratis</h3>
+                    <p>Koneksi internet berkecepatan tinggi di seluruh area hotel.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Parkir Gratis</h3>
+                    <p>Area parkir luas dan aman untuk kendaraan Anda.</p>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="fasilitas.html" class="btn btn-outline">Lihat Semua Fasilitas</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Testimoni</span>
+                <h2 class="section-title">Apa Kata Tamu Kami</h2>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Akomodasi ini sangat cocok untuk para wisatawan keluarga atau tour bersama teman. Karena lokasinya strategis serta harga yang relatif murah, namun saya sendiri kurang nyaman dengan keberadaan hotel di dalam sekolah. Tapi pengelolaan hotel tersebut cukup memuaskan👍"</p>
+                    <div class="testimonial-author">
+                        <img src="images/1552521043745-800x800-FIT_AND_TRIM-aa1bcde8cba2e2ab23997d36a5155b2f.jpg" alt="Budi Santoso">
+                        <div class="author-info">
+                            <h4>Nurhana S.</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Pelayanan oke, kamar luas, fasilitas juga oke meski lokasi di dalam sekolahan namun nyaman"</p>
+                    <div class="testimonial-author">
+                        <img src="images/17207653_1726380022564.jpg" alt="Siti Rahayu">
+                        <div class="author-info">
+                            <h4>Yuanita D.</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"Kamar luas, bersih, pelayanan baik, tapi bagaimanapun ini adalah hotel pendidikan, jadi karyawannya adalah anak-anak SMK perhotelan. Tapi value yang didapat dari apa yang kita bayar sangat maksimal. Minusnya tidak ada air panas saja, tapi bisa minta kalo butuh dan dilayani."</p>
+                    <div class="testimonial-author">
+                        <img src="images/15254274_1764503611692.jpg" alt="Ahmad Wijaya">
+                        <div class="author-info">
+                            <h4>yordan p. a.</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-nav">
+                    <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-overlay"></div>
+        <div class="container">
+            <div class="cta-content">
+                <h2>Siap Menginap di Edotel Kusuma?</h2>
+                <p>Pesan sekarang dan dapatkan diskon spesial hingga 50% untuk pemesanan langsung!</p>
+                <a href="kontak.html" class="btn btn-primary btn-lg">Pesan Sekarang</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <span class="logo-icon"><i class="fas fa-hotel"></i></span>
+                        <span class="logo-text">Edotel <span>Kusuma</span></span>
+                    </div>
+                    <p>Hotel Edotel Kusuma menyediakan pengalaman menginap terbaik dengan pelayanan berkualitas dan fasilitas modern.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Tautan Cepat</h3>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="kamar.html">Kamar</a></li>
+                        <li><a href="fasilitas.html">Fasilitas</a></li>
+                        <li><a href="kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Fasilitas</h3>
+                    <ul>
+                        <li><a href="fasilitas.html">Kolam Renang</a></li>
+                        <li><a href="fasilitas.html">Restoran</a></li>
+                        <li><a href="fasilitas.html">Pusat Kebugaran</a></li>
+                        <li><a href="fasilitas.html">Spa & Wellness</a></li>
+                        <li><a href="fasilitas.html">Ruang Meeting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Hubungi Kami</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Jl. Kusuma No. 123, Kota Indah</li>
+                        <li><i class="fas fa-phone"></i> (021) 1234-5678</li>
+                        <li><i class="fas fa-envelope"></i> info@edotelkusuma.com</li>
+                        <li><i class="fas fa-clock"></i> 24 Jam</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Hotel Edotel Kusuma. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
